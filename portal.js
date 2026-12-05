@@ -96,7 +96,13 @@ function render(games) {
     const details = document.createElement("div");
     details.className = "game-details";
     const title = document.createElement("h2");
-    title.textContent = game.title;
+    const button = document.createElement("button");
+    button.className = "game-launch";
+    button.type = "button";
+    button.textContent = game.title;
+    button.setAttribute("aria-label", `Jugar a ${game.title}`);
+    button.addEventListener("click", () => play(game, button));
+    title.append(button);
     const category = document.createElement("small");
     category.className = "category";
     category.textContent = game.category;
@@ -119,24 +125,16 @@ function render(games) {
       }
       details.append(tagList);
     }
-    const button = document.createElement("button");
-    button.type = "button";
-    button.textContent = "Jugar";
-    button.setAttribute("aria-label", `Jugar a ${game.title}`);
-    button.addEventListener("click", () => play(game, button));
-    const actions = document.createElement("div");
-    actions.className = "game-actions";
-    actions.append(button);
     if (video) {
       const link = document.createElement("a");
+      link.className = "game-video-link";
       link.href = video;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "Ver vídeo";
       link.setAttribute("aria-label", `Ver vídeo de ${game.title}`);
-      actions.append(link);
+      details.append(link);
     }
-    details.append(actions);
     item.append(art, details);
     return item;
   }));
