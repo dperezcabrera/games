@@ -39,6 +39,8 @@ main { padding-block: var(--space) 3rem; }
   padding: 0;
   list-style: none;
 }
+.catalog-footer { margin-top: var(--space); text-align: center; }
+.catalog-footer a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .5rem; color: var(--muted); font-size: .875rem; }
 
 .game {
   display: grid;

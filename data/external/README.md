@@ -2,6 +2,8 @@
 
 Edita [`games.json`](games.json). Copia un objeto por cada juego dentro de la lista `games` y separa los objetos con comas.
 
+Para proponer un juego desde GitHub, inicia sesión y abre el editor del catálogo. Añade tu ficha al final de la lista. Si GitHub te ofrece crear un fork, acéptalo. Guarda el cambio en una rama y pulsa «Create pull request». [Editar el catálogo en GitHub](https://github.com/dperezcabrera/games/edit/main/data/external/games.json)
+
 ```json
 {
   "games": [
