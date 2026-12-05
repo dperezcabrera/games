@@ -8,7 +8,18 @@
 </head>
 <body>
   <main class="shell">
+    <header class="catalog-bar">
+      <form id="catalog-search" role="search">
+        <label class="visually-hidden" for="search-games">Buscar juegos</label>
+        <input id="search-games" type="search" placeholder="Buscar juegos" disabled>
+        <label class="visually-hidden" for="search-category">Categoría</label>
+        <select id="search-category" disabled>
+          <option value="">Todas las categorías</option>
+        </select>
+      </form>
+    </header>
     <p id="status" role="status">Cargando juegos…</p>
+    <p id="search-status" role="status" hidden></p>
     <ul id="games" aria-label="Juegos"></ul>
     <noscript>Activa JavaScript para consultar el catálogo.</noscript>
     <footer class="catalog-footer">

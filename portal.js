@@ -142,6 +142,41 @@ function render(games) {
   }));
 }
 
+function setupSearch(games) {
+  const form = document.querySelector("#catalog-search");
+  const search = document.querySelector("#search-games");
+  const category = document.querySelector("#search-category");
+  const searchStatus = document.querySelector("#search-status");
+  const normalize = value => value.normalize("NFD").replace(/[\p{Diacritic}'’]/gu, "").toLocaleLowerCase("es");
+  const cards = games.map((game, index) => ({
+    element: list.children[index],
+    category: game.category,
+    text: normalize([game.title, game.author, game.category, ...gameTags(game.tags)].join(" ")),
+  }));
+  const categories = [...new Set(games.map(game => game.category))].sort((a, b) => a.localeCompare(b, "es"));
+  category.append(...categories.map(name => new Option(name, name)));
+
+  function filter() {
+    const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
+    const selected = category.value;
+    let matches = 0;
+    for (const card of cards) {
+      const visible = (!selected || card.category === selected) && terms.every(term => card.text.includes(term));
+      card.element.hidden = !visible;
+      if (visible) matches++;
+    }
+    cards[0].element.classList.toggle("featured", !selected && !terms.length);
+    searchStatus.hidden = matches > 0;
+    searchStatus.textContent = matches ? "" : "No se encontraron juegos.";
+  }
+  form.addEventListener("submit", event => event.preventDefault());
+  search.addEventListener("input", filter);
+  category.addEventListener("change", filter);
+  search.disabled = false;
+  category.disabled = false;
+  filter();
+}
+
 function addVideoPreview(card, art, url) {
   const preview = document.createElement("video");
   preview.className = "game-preview";
@@ -226,7 +261,9 @@ async function refresh() {
     else if (!games.has(url)) missing = true;
   });
   const externalAvailable = external.status === "fulfilled" && addExternalGames(games, external.value);
-  render([...games.values()]);
+  const catalog = [...games.values()];
+  render(catalog);
+  if (catalog.length) setupSearch(catalog);
   if (discovery.status === "rejected" || missing || backup.status === "rejected" || !externalAvailable) {
     status.textContent = games.size ? "Catálogo parcial. Algunas fuentes no han respondido." : "No se ha podido cargar el catálogo.";
   } else {
