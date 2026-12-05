@@ -10,12 +10,17 @@
   <main class="shell">
     <header class="catalog-bar">
       <form id="catalog-search" role="search">
-        <label class="visually-hidden" for="search-games">Buscar juegos</label>
-        <input id="search-games" type="search" placeholder="Buscar juegos" disabled>
         <label class="visually-hidden" for="search-category">Categoría</label>
         <select id="search-category" disabled>
           <option value="">Todas las categorías</option>
         </select>
+        <div class="search-field">
+          <label class="visually-hidden" for="search-games">Buscar juegos</label>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M10 3a7 7 0 1 0 4.2 12.6l5.1 5.1 1.4-1.4-5.1-5.1A7 7 0 0 0 10 3Zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10Z"/>
+          </svg>
+          <input id="search-games" type="search" placeholder="Buscar juegos" disabled>
+        </div>
       </form>
     </header>
     <p id="status" role="status">Cargando juegos…</p>
@@ -23,7 +28,7 @@
     <ul id="games" aria-label="Juegos"></ul>
     <noscript>Activa JavaScript para consultar el catálogo.</noscript>
     <footer class="catalog-footer">
-      <a href="https://github.com/dperezcabrera/games/edit/main/data/external/games.json">Proponer un juego</a>
+      <button id="proposal-trigger" type="button" aria-haspopup="dialog">Proponer un juego</button>
     </footer>
   </main>
 
@@ -45,6 +50,30 @@
     <iframe id="game-frame" title="Reproductor del juego" allow="fullscreen; gamepad; autoplay"
       sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-forms"
       referrerpolicy="no-referrer"></iframe>
+  </dialog>
+
+  <dialog id="proposal" aria-labelledby="proposal-title">
+    <header class="proposal-header">
+      <h2 id="proposal-title">Proponer un juego</h2>
+      <form method="dialog">
+        <button type="submit" class="proposal-close" aria-label="Cerrar" autofocus>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z"/>
+          </svg>
+        </button>
+      </form>
+    </header>
+    <div class="proposal-body">
+      <ol>
+        <li>Inicia sesión en GitHub y abre el catálogo. Crea un fork si GitHub te lo pide.</li>
+        <li>Añade una ficha al final de la lista <code>games</code> con el nombre, la categoría y el enlace directo al juego. Puedes incluir autor, etiquetas, portada y vídeo.</li>
+        <li>Guarda el cambio en una rama y elige «Create pull request» para enviarlo a revisión.</li>
+      </ol>
+    </div>
+    <footer class="proposal-footer">
+      <a href="https://github.com/dperezcabrera/games/blob/main/data/external/README.md">Ver plantilla</a>
+      <a class="proposal-primary" href="https://github.com/dperezcabrera/games/edit/main/data/external/games.json">Editar en GitHub</a>
+    </footer>
   </dialog>
   <script type="module" src="./portal.js"></script>
 </body>

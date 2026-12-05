@@ -6,8 +6,12 @@ const player = document.querySelector("#player");
 const playerTitle = document.querySelector("#player-title");
 const frame = document.querySelector("#game-frame");
 const openGame = document.querySelector("#open-game");
+const proposal = document.querySelector("#proposal");
+const proposalTrigger = document.querySelector("#proposal-trigger");
 let playerTrigger;
 
+proposalTrigger.addEventListener("click", () => proposal.showModal());
+proposal.addEventListener("close", () => proposalTrigger.focus());
 document.querySelector("#close-player").addEventListener("click", () => player.close());
 player.addEventListener("close", () => {
   frame.removeAttribute("src");
