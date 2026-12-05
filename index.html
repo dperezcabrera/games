@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juegos</title>
+  <link rel="stylesheet" href="./portal.css">
+</head>
+<body>
+  <main class="shell">
+    <p id="status" role="status">Cargando juegos…</p>
+    <ul id="games" aria-label="Juegos"></ul>
+    <noscript>Activa JavaScript para consultar el catálogo.</noscript>
+  </main>
+
+  <dialog id="player" aria-labelledby="player-title">
+    <header class="player-bar">
+      <h2 id="player-title"></h2>
+      <a id="open-game" target="_blank" rel="noopener noreferrer"
+        aria-label="Abrir el juego en otra pestaña" title="Abrir el juego en otra pestaña">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M13 3h8v8h-2V6.4l-8.3 8.3-1.4-1.4L17.6 5H13V3ZM5 5h5v2H5v12h12v-5h2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/>
+        </svg>
+      </a>
+      <button type="button" id="close-player" aria-label="Cerrar el juego" title="Cerrar el juego" autofocus>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12l5.6 5.6-1.4 1.4-5.6-5.6L6.4 19 5 17.6l5.6-5.6L5 6.4 6.4 5Z"/>
+        </svg>
+      </button>
+    </header>
+    <iframe id="game-frame" title="Reproductor del juego" allow="fullscreen; gamepad; autoplay"
+      sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-forms"
+      referrerpolicy="no-referrer"></iframe>
+  </dialog>
+  <script type="module" src="./portal.js"></script>
+</body>
+</html>

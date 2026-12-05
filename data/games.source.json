@@ -1,0 +1,51 @@
+[
+  {
+    "repository": "age-of-anthills",
+    "title": "Age of Anthills",
+    "category": "Estrategia",
+    "description": "Funda una colonia de hormigas, excava tu hormiguero y compite por los recursos.",
+    "cover": "./assets/covers/age-of-anthills.webp",
+    "tags": [
+      "RTS",
+      "Gestión de recursos",
+      "Un jugador"
+    ],
+    "author": "dperezcabrera"
+  },
+  {
+    "repository": "monoplaza-gp",
+    "title": "Monoplaza GP",
+    "category": "Carreras",
+    "description": "Compite en monoplaza o entrena contra el fantasma de tu mejor vuelta.",
+    "cover": "./assets/covers/monoplaza-gp.webp",
+    "tags": [
+      "Monoplazas",
+      "Contrarreloj"
+    ],
+    "author": "dperezcabrera"
+  },
+  {
+    "repository": "murcia-driver",
+    "title": "Murcia Driver",
+    "category": "Conducción",
+    "description": "Conduce por las calles de Murcia en un mapa basado en la ciudad real.",
+    "cover": "./assets/covers/murcia-driver.webp",
+    "tags": [
+      "Exploración",
+      "Mapa real"
+    ],
+    "author": "dperezcabrera"
+  },
+  {
+    "repository": "Poker-AI",
+    "title": "Poker AI",
+    "category": "Cartas",
+    "description": "Juega al póker Texas Hold’em sin límite.",
+    "cover": "./assets/covers/poker-ai.webp",
+    "tags": [
+      "Póker",
+      "Texas Hold’em"
+    ],
+    "author": "dperezcabrera"
+  }
+]

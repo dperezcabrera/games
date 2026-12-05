@@ -1,0 +1,65 @@
+{
+  "games": [
+    {
+      "id": "age-of-anthills",
+      "title": "Age of Anthills",
+      "description": "Funda una colonia de hormigas, excava tu hormiguero y compite por los recursos.",
+      "category": "Estrategia",
+      "url": "https://dperezcabrera.github.io/age-of-anthills/",
+      "repository": "https://github.com/dperezcabrera/age-of-anthills",
+      "pageTitle": "Age of Anthills · 3D",
+      "cover": "./assets/covers/age-of-anthills.webp",
+      "tags": [
+        "RTS",
+        "Gestión de recursos",
+        "Un jugador"
+      ],
+      "author": "dperezcabrera"
+    },
+    {
+      "id": "monoplaza-gp",
+      "title": "Monoplaza GP",
+      "description": "Compite en monoplaza o entrena contra el fantasma de tu mejor vuelta.",
+      "category": "Carreras",
+      "url": "https://dperezcabrera.github.io/monoplaza-gp/",
+      "repository": "https://github.com/dperezcabrera/monoplaza-gp",
+      "pageTitle": "Monoplaza GP",
+      "cover": "./assets/covers/monoplaza-gp.webp",
+      "tags": [
+        "Monoplazas",
+        "Contrarreloj"
+      ],
+      "author": "dperezcabrera"
+    },
+    {
+      "id": "murcia-driver",
+      "title": "Murcia Driver",
+      "description": "Conduce por las calles de Murcia en un mapa basado en la ciudad real.",
+      "category": "Conducción",
+      "url": "https://dperezcabrera.github.io/murcia-driver/",
+      "repository": "https://github.com/dperezcabrera/murcia-driver",
+      "pageTitle": "Murcia Driver",
+      "cover": "./assets/covers/murcia-driver.webp",
+      "tags": [
+        "Exploración",
+        "Mapa real"
+      ],
+      "author": "dperezcabrera"
+    },
+    {
+      "id": "poker-ai",
+      "title": "Poker AI",
+      "description": "Juega al póker Texas Hold’em sin límite.",
+      "category": "Cartas",
+      "url": "https://dperezcabrera.github.io/Poker-AI/",
+      "repository": "https://github.com/dperezcabrera/Poker-AI",
+      "pageTitle": "Texas Hold'em No-Limit Poker",
+      "cover": "./assets/covers/poker-ai.webp",
+      "tags": [
+        "Póker",
+        "Texas Hold’em"
+      ],
+      "author": "dperezcabrera"
+    }
+  ]
+}
