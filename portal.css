@@ -19,24 +19,25 @@ html:has(#player[open]) { scrollbar-gutter: auto; }
 h2 { margin: 0; line-height: 1.05; letter-spacing: -.045em; overflow-wrap: anywhere; }
 main { padding-block: var(--space) 3rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.catalog-bar { display: flex; justify-content: flex-end; margin-bottom: var(--space); }
+.catalog-bar {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 calc(-1 * var(--space)) var(--space);
+  padding: 0 var(--space) .5rem;
+  border-bottom: 1px solid var(--border);
+}
 #catalog-search {
   display: grid;
   grid-template-columns: minmax(0, 13rem) minmax(0, 21rem);
   width: min(100%, 35rem);
   gap: .5rem;
-  padding: .25rem;
-  border: 1px solid var(--border);
-  border-radius: .875rem;
-  background: var(--surface);
 }
 #catalog-search input, #catalog-search select {
   width: 100%;
   min-width: 0;
   min-height: 44px;
   padding: .5rem .75rem;
-  border: 1px solid transparent;
-  border-radius: .625rem;
+  border: 0;
   background: transparent;
   color: var(--text);
   font: inherit;
@@ -44,7 +45,7 @@ main { padding-block: var(--space) 3rem; }
 #catalog-search select { cursor: pointer; }
 .search-field { display: grid; align-items: center; position: relative; min-width: 0; }
 .search-field svg { position: absolute; inset-inline-start: .875rem; width: 1em; height: 1em; color: var(--accent); pointer-events: none; }
-#catalog-search input { padding-inline-start: 2.25rem; border-color: var(--border); background: var(--bg); }
+#catalog-search input { padding-inline-start: 2.25rem; }
 #catalog-search input::placeholder { color: var(--muted); }
 #search-status { color: var(--muted); }
 #status { margin: 0; }
