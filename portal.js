@@ -65,7 +65,7 @@ async function discover() {
 function render(games) {
   list.replaceChildren(...games.map((game, index) => {
     const item = document.createElement("li");
-    item.className = "game";
+    item.className = index === 0 ? "game featured" : "game";
     const art = document.createElement("div");
     art.className = "game-art";
     art.setAttribute("aria-hidden", "true");

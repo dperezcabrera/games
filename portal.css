@@ -56,6 +56,9 @@ main { padding-block: var(--space) 3rem; }
 .game-art svg { width: 4em; height: 4em; color: var(--accent); }
 .game-details { padding: clamp(.75rem, 1vw, var(--space)); }
 .game h2 { font-size: clamp(1.15rem, 2vw, 1.5rem); }
+.featured { grid-column: 1 / -1; }
+.featured h2 { font-size: clamp(1.75rem, 5vw, 4rem); }
+.featured .game-details { align-self: center; padding: clamp(1rem, 4vw, 3rem); }
 .category { display: block; color: var(--accent); font-weight: 650; margin-bottom: .5rem; overflow-wrap: anywhere; }
 .game-author { margin: .25rem 0 0; color: var(--muted); font-size: .875rem; overflow-wrap: anywhere; }
 .game-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: .75rem 0 0; padding: 0; list-style: none; }
@@ -111,4 +114,9 @@ dialog[open] { display: grid; grid-template-rows: 45px minmax(0, 1fr); }
 
 @media (max-width: 38rem) {
   #games { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); }
+}
+
+@media (min-width: 48rem) {
+  .featured { grid-template-columns: 3fr 2fr; }
+  .featured .game-art { aspect-ratio: auto; min-height: clamp(17rem, 27vw, 29rem); }
 }
