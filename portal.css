@@ -17,13 +17,14 @@ html:has(dialog[open]) { overflow: hidden; }
 html:has(#player[open]) { scrollbar-gutter: auto; }
 .shell { width: calc(100% - 2 * var(--space)); margin-inline: auto; }
 h2 { margin: 0; line-height: 1.05; letter-spacing: -.045em; overflow-wrap: anywhere; }
-main { padding-block: var(--space) 3rem; }
+main { padding-bottom: 3rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .catalog-bar {
   display: flex;
   justify-content: flex-end;
   margin: 0 calc(-1 * var(--space)) var(--space);
-  padding: 0 var(--space) .5rem;
+  padding: var(--space) var(--space) .5rem;
+  background: var(--surface);
   border-bottom: 1px solid var(--border);
 }
 #catalog-search {
