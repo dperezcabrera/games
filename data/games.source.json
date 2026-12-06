@@ -38,7 +38,7 @@
   },
   {
     "repository": "Poker-AI",
-    "title": "Poker AI",
+    "title": "Poker",
     "category": "Cartas",
     "description": "Juega al póker Texas Hold’em sin límite.",
     "cover": "./assets/covers/poker-ai.webp",
