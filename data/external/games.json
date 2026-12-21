@@ -95,6 +95,17 @@
         "Montaña abierta"
       ],
       "cover": "https://lastchair.dev/previews/last-chair.jpg"
+    },
+    {
+      "url": "https://formula.mindblown.ai/",
+      "title": "Formula Racer",
+      "category": "Carreras",
+      "tags": [
+        "Fórmula",
+        "Las Vegas",
+        "Contra rivales"
+      ],
+      "cover": "https://formula.mindblown.ai/thumb.webp"
     }
   ]
 }
