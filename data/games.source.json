@@ -9,8 +9,7 @@
       "RTS",
       "Gestión de recursos",
       "Un jugador"
-    ],
-    "author": "dperezcabrera"
+    ]
   },
   {
     "repository": "monoplaza-gp",
@@ -21,8 +20,7 @@
     "tags": [
       "Monoplazas",
       "Contrarreloj"
-    ],
-    "author": "dperezcabrera"
+    ]
   },
   {
     "repository": "murcia-driver",
@@ -33,8 +31,7 @@
     "tags": [
       "Exploración",
       "Mapa real"
-    ],
-    "author": "dperezcabrera"
+    ]
   },
   {
     "repository": "Poker-AI",
@@ -45,7 +42,6 @@
     "tags": [
       "Póker",
       "Texas Hold’em"
-    ],
-    "author": "dperezcabrera"
+    ]
   }
 ]

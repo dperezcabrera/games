@@ -111,12 +111,6 @@ function render(games) {
     category.className = "category";
     category.textContent = game.category;
     details.append(category, title);
-    if (typeof game.author === "string" && game.author.trim()) {
-      const author = document.createElement("p");
-      author.className = "game-author";
-      author.textContent = game.author.trim();
-      details.append(author);
-    }
     const tags = gameTags(game.tags);
     if (tags.length) {
       const tagList = document.createElement("ul");
@@ -153,7 +147,7 @@ function setupSearch(games) {
   const cards = games.map((game, index) => ({
     element: list.children[index],
     category: game.category,
-    text: normalize([game.title, game.author, game.category, ...gameTags(game.tags)].join(" ")),
+    text: normalize([game.title, game.category, ...gameTags(game.tags)].join(" ")),
   }));
   const categories = [...new Set(games.map(game => game.category))].sort((a, b) => a.localeCompare(b, "es"));
   category.append(...categories.map(name => new Option(name, name)));
