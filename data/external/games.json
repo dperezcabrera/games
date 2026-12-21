@@ -28,7 +28,8 @@
         "Descenso MTB",
         "Contrarreloj",
         "Primera persona"
-      ]
+      ],
+      "cover": "./assets/covers/black-snake.webp"
     },
     {
       "url": "https://sbysim.com/",
@@ -37,7 +38,8 @@
       "tags": [
         "Ciudad",
         "Mundo abierto"
-      ]
+      ],
+      "cover": "./assets/covers/sbysim.webp"
     },
     {
       "url": "https://rupture.al3d.chatgpt.site/",
@@ -58,7 +60,8 @@
         "Vuelo",
         "Tenochtitlan",
         "Mundo abierto"
-      ]
+      ],
+      "cover": "./assets/covers/tenochtitlan.webp"
     },
     {
       "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
