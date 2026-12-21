@@ -1,3 +1,54 @@
 {
-  "games": []
+  "games": [
+    {
+      "url": "https://castelldefels-vice.kluiii.chatgpt.site/",
+      "title": "Castelldefels Vice",
+      "category": "Conducción",
+      "tags": [
+        "3D",
+        "Misiones",
+        "Policía"
+      ],
+      "cover": "https://castelldefels-vice.kluiii.chatgpt.site/portada.jpg"
+    },
+    {
+      "url": "https://blind-crest.zavrenn.workers.dev/",
+      "title": "Blind Crest",
+      "category": "Carreras",
+      "tags": [
+        "Contra rivales",
+        "Circuito"
+      ]
+    },
+    {
+      "url": "https://black-snake-mtb.bentdoai.chatgpt.site/",
+      "title": "Black Snake",
+      "category": "Deportes",
+      "tags": [
+        "Descenso MTB",
+        "Contrarreloj",
+        "Primera persona"
+      ]
+    },
+    {
+      "url": "https://sbysim.com/",
+      "title": "SBYSIM",
+      "category": "Simulación",
+      "tags": [
+        "Ciudad",
+        "Mundo abierto"
+      ]
+    },
+    {
+      "url": "https://rupture.al3d.chatgpt.site/",
+      "title": "Rupture",
+      "category": "Lucha",
+      "tags": [
+        "Oleadas",
+        "Cámara lenta",
+        "Táctil"
+      ],
+      "cover": "https://rupture.al3d.chatgpt.site/rupture.jpg"
+    }
+  ]
 }
