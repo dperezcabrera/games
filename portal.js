@@ -110,6 +110,13 @@ function render(games) {
     const category = document.createElement("small");
     category.className = "category";
     category.textContent = game.category;
+    if (/^\+\d{1,2}$/.test(game.age ?? "")) {
+      const age = document.createElement("span");
+      age.className = "age";
+      age.textContent = game.age;
+      age.title = `Para mayores de ${game.age.slice(1)} años`;
+      category.append(age);
+    }
     details.append(category, title);
     const tags = gameTags(game.tags);
     if (tags.length) {
