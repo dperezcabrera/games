@@ -84,6 +84,17 @@
         "Rápidos",
         "Moto de agua"
       ]
+    },
+    {
+      "url": "https://lastchair.dev/",
+      "title": "Last Chair",
+      "category": "Deportes",
+      "tags": [
+        "Esquí",
+        "Snowboard",
+        "Montaña abierta"
+      ],
+      "cover": "https://lastchair.dev/previews/last-chair.jpg"
     }
   ]
 }
