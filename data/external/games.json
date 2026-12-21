@@ -140,18 +140,6 @@
         "En vietnamita"
       ],
       "cover": "./assets/covers/hmc-offroad.webp"
-    },
-    {
-      "url": "https://opengame.io/g/ndjgzw334r",
-      "title": "Riffraff Regatta",
-      "category": "Deportes",
-      "tags": [
-        "Vela",
-        "Sídney-Hobart",
-        "Primera persona",
-        "Cooperativo"
-      ],
-      "cover": "https://opengame.io/api/og/game/ndjgzw334r/card?v=17&d=18&a=b9182934"
     }
   ]
 }
