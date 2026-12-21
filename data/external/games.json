@@ -152,6 +152,17 @@
         "Cooperativo"
       ],
       "cover": "https://opengame.io/api/og/game/ndjgzw334r/card?v=17&d=18&a=b9182934"
+    },
+    {
+      "url": "https://jasonmichalas.github.io/rings-of-cronus/",
+      "title": "Rings of Cronus",
+      "category": "Deportes",
+      "tags": [
+        "Patinaje sobre hielo",
+        "Anillos planetarios",
+        "Arcade"
+      ],
+      "cover": "https://jasonmichalas.github.io/rings-of-cronus/cover.jpg"
     }
   ]
 }
