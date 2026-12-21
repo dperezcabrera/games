@@ -59,6 +59,17 @@
         "Tenochtitlan",
         "Mundo abierto"
       ]
+    },
+    {
+      "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "title": "Strada: Passo Sera",
+      "category": "Carreras",
+      "tags": [
+        "Deportivos",
+        "Contrarreloj",
+        "Etapas"
+      ],
+      "cover": "https://strada-passo-sera.lexn8.chatgpt.site/strada.png"
     }
   ]
 }
