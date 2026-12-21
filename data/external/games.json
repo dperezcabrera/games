@@ -106,6 +106,28 @@
         "Contra rivales"
       ],
       "cover": "https://formula.mindblown.ai/thumb.webp"
+    },
+    {
+      "url": "https://theogony.app/",
+      "title": "Theogony",
+      "category": "Estrategia",
+      "tags": [
+        "Escaramuza",
+        "Un contra uno",
+        "Tutorial opcional"
+      ],
+      "cover": "./assets/covers/theogony.webp"
+    },
+    {
+      "url": "https://ashishgogna.itch.io/speedboard",
+      "title": "Speedboard",
+      "category": "Carreras",
+      "tags": [
+        "Monopatín",
+        "Descenso",
+        "Arcade"
+      ],
+      "cover": "https://img.itch.zone/aW1nLzM0Mzk5NjEyLnBuZw==/original/IFQW7X.png"
     }
   ]
 }
