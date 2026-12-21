@@ -128,6 +128,17 @@
         "Arcade"
       ],
       "cover": "https://img.itch.zone/aW1nLzM0Mzk5NjEyLnBuZw==/original/IFQW7X.png"
+    },
+    {
+      "url": "https://hanmmanhcuong.io.vn/xe-dia-hinh/",
+      "title": "HMC Offroad: Đèo Gió Đỏ",
+      "category": "Carreras",
+      "tags": [
+        "Todoterreno",
+        "Rally del desierto",
+        "En vietnamita"
+      ],
+      "cover": "./assets/covers/hmc-offroad.webp"
     }
   ]
 }
