@@ -185,6 +185,17 @@
         "Día y noche"
       ],
       "cover": "https://castle-siege-ochre.vercel.app/share.jpg"
+    },
+    {
+      "url": "https://barcelonaopencity.com/",
+      "title": "Barcelona Open City",
+      "category": "Conducción",
+      "tags": [
+        "Mundo abierto",
+        "Barcelona real",
+        "Multijugador"
+      ],
+      "cover": "https://barcelonaopencity.com/compartir.jpg"
     }
   ]
 }
