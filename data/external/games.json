@@ -163,6 +163,17 @@
         "Arcade"
       ],
       "cover": "https://jasonmichalas.github.io/rings-of-cronus/cover.jpg"
+    },
+    {
+      "url": "https://elgritosagrado.com/",
+      "title": "El Grito Sagrado",
+      "category": "Estrategia",
+      "tags": [
+        "Historia argentina",
+        "Quince misiones",
+        "1520-1916"
+      ],
+      "cover": "https://elgritosagrado.com/img/tarjeta.jpg"
     }
   ]
 }
