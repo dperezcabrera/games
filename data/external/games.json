@@ -207,6 +207,17 @@
         "Por turnos"
       ],
       "cover": "./assets/covers/dan-chess.webp"
+    },
+    {
+      "url": "https://opengame.io/g/i76hyyd6xa",
+      "title": "Zero Sun",
+      "category": "Lucha",
+      "tags": [
+        "Mechas gigantes",
+        "Duelo de espadas",
+        "Ciudad destructible"
+      ],
+      "cover": "https://opengame.io/api/og/game/i76hyyd6xa/card?d=18&own=03cbaf25"
     }
   ]
 }
