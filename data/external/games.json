@@ -218,6 +218,18 @@
         "Ciudad destructible"
       ],
       "cover": "https://opengame.io/api/og/game/i76hyyd6xa/card?d=18&own=03cbaf25"
+    },
+    {
+      "url": "https://westernfront.to/",
+      "title": "Theater of Operations",
+      "category": "Acción",
+      "tags": [
+        "Shooter",
+        "Primera guerra mundial",
+        "Multijugador",
+        "Acceso anticipado"
+      ],
+      "cover": "./assets/covers/theater-of-operations.webp"
     }
   ]
 }
