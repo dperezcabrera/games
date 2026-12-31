@@ -230,6 +230,18 @@
         "Acceso anticipado"
       ],
       "cover": "./assets/covers/theater-of-operations.webp"
+    },
+    {
+      "url": "https://breadandbolts.dmytrokrasun.com/",
+      "title": "Bread and Bolts",
+      "category": "Acción",
+      "tags": [
+        "Defensa",
+        "Ballesta",
+        "Roma",
+        "Un jugador"
+      ],
+      "cover": "https://breadandbolts.dmytrokrasun.com/assets/6cb33141f1541197-og.jpg"
     }
   ]
 }
