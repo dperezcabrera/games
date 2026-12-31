@@ -196,6 +196,17 @@
         "Multijugador"
       ],
       "cover": "https://barcelonaopencity.com/compartir.jpg"
+    },
+    {
+      "url": "https://dan.dev/chess/",
+      "title": "Chess",
+      "category": "Estrategia",
+      "tags": [
+        "Ajedrez",
+        "Ejércitos animados",
+        "Por turnos"
+      ],
+      "cover": "./assets/covers/dan-chess.webp"
     }
   ]
 }
