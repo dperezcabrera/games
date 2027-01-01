@@ -242,6 +242,17 @@
         "Un jugador"
       ],
       "cover": "https://breadandbolts.dmytrokrasun.com/assets/6cb33141f1541197-og.jpg"
+    },
+    {
+      "url": "https://jetstream3000.magnific-public.com/",
+      "title": "Jet Stream 3000",
+      "category": "Carreras",
+      "tags": [
+        "Antigravedad",
+        "Uno o dos jugadores",
+        "Ocho pilotos"
+      ],
+      "cover": "./assets/covers/jet-stream-3000.webp"
     }
   ]
 }
